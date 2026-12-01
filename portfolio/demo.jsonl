@@ -1,0 +1,3 @@
+{"ms":0,"http_status":200,"headers":{"X-UStreamer-Online":"true","X-UStreamer-Width":"1280","X-UStreamer-Height":"720"}}
+{"ms":100,"http_status":200,"headers":{"X-UStreamer-Online":"false","X-UStreamer-Width":"640","X-UStreamer-Height":"480"}}
+{"ms":250,"http_status":200,"headers":{"X-UStreamer-Online":"true","X-UStreamer-Width":"1920","X-UStreamer-Height":"1080"}}
