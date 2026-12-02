@@ -1,8 +1,26 @@
-# 机房服务器远程画面与键鼠控制台
+# PiKVM 视频采集中断与恢复诊断系统
 
-服务器停在启动画面时，普通远程桌面无法使用。值班人员需要远程看到真实 HDMI 输出并操作键鼠，视频源掉线后还要判断服务器是否恢复。
+读取远程控制台采集服务的快照响应，还原视频源离线、恢复和分辨率变化的时间线。将 HTTP 请求错误单独列出，帮助排查问题发生在视频输入还是服务访问环节。
 
-[代码、样例和运行方式](portfolio/README.md)
+**[查看核心源码 · `stream_recovery.py`](stream_recovery.py)**
 
-原工程 https://github.com/pikvm/kvmd ，对应提交为 `8d8ef217d83e9bb16df1f771e9b79d418796914c`。
-需要原工程接口的用例，请检出此版本，将本仓库的 portfolio 目录放在其根目录，再按项目说明运行。
+[test_portfolio.py](test_portfolio.py) · [demo.jsonl](demo.jsonl)
+
+## 快速运行
+
+在本仓库根目录运行。环境要求：Python 3.11 或更高版本。
+
+```sh
+python stream_recovery.py demo.jsonl
+python -B -m unittest discover -s . -v
+```
+
+## 验证范围
+
+合成记录中，720p 画面在 100 ms 首次被标为离线，250 ms 的在线样本为 1080p。另一组回放中，HTTP 503 只增加请求失败计数。
+
+[输入格式、接口说明与更多用法](IMPLEMENTATION.md)
+
+## 接口与来源
+
+接口或数据格式参考 kvmd。[来源与对应版本](UPSTREAM.md)
