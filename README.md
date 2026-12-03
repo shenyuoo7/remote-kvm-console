@@ -18,8 +18,4 @@ python -B -m unittest discover -s . -v
 
 - [查看核心源码 · stream_recovery.py](project-extensions/remote-kvm-console/stream_recovery.py)
 - [KVM后台服务](kvmd) · [控制台](web) · [设备固件](firmware)
-- [接口、输入格式与示例](project-extensions/remote-kvm-console/IMPLEMENTATION.md)
-
-## 开源组件与许可
-
-PiKVM KVMD 提供视频采集服务和远程控制台。 [PiKVM KVMD 固定版本](https://github.com/pikvm/kvmd/tree/8d8ef217d83e9bb16df1f771e9b79d418796914c) · [构建文档](README.upstream.md) · [许可说明](LICENSE)
+- [接口、输入格式与示例](project-extensions/remote-kvm-console/IMPLEMENTATION.md) · [PiKVM KVMD 工程文档](README.upstream.md)
